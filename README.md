@@ -109,6 +109,11 @@ La fresque du bénévolat a été créée par la start-up d’Etat JeVeuxAider.g
 _Créée en 2023_  
 L'association "La Fresque du Vélo" a pour but de promouvoir la pratique du vélo pour le plus grand nombre. L’association a une visée éducative autour des bienfaits du vélo, et promeut un développement plus durable des mobilités en France.
 
+## [La Neurofresque](https://blobrain.com/neurofresque)
+<a href="https://blobrain.com/neurofresque"><img src="logos/neurofresque.png" align="right" width="150" alt="Logo de la Neurofresque"></a>
+_Créée en 2026_  
+La Neurofresque est un atelier collaboratif de 2 heures sur l'IA au travail. Autour d'une table, jusqu'à 7 participants relient 52 cartes — usages de l'IA, capacités humaines sollicitées, points de vigilance — construisent la fresque de leur équipe et choisissent leurs propres garde-fous. Animée par Blobrain, ou par vos propres formateurs avec le kit animateur.
+
 # Ressources
 - [Document Google Sheet](https://docs.google.com/spreadsheets/d/1q_9L9U8Gn6qX7Wgcu7sAwo9fnUcbeSGHJGYqm_1nHs0/edit?usp=sharing) tenu à jour par la communauté (avec celles qui sont encore en construction)
 - [Page wiki référençant les fresques amies](https://wiki.climatefresk.org/?title=Les_fresques_amies)
